@@ -59,6 +59,33 @@ img{max-width:100%;display:block}
 .plantao a{text-decoration:none}
 .plantao a:hover{text-decoration:underline}
 
+.gir-dia{margin:24px 0;background:#14181c;color:#fff;border-radius:6px;padding:22px 22px 20px}
+.gir-dia small{display:block;font:800 .75rem var(--sans);color:var(--hot);text-transform:uppercase;letter-spacing:.06em}
+.gir-dia strong{display:block;font:700 clamp(1.8rem,5vw,2.6rem)/1.1 var(--serif);margin:6px 0 8px}
+.gir-dia p{margin:0 0 14px;font:400 1.05rem/1.5 var(--serif);opacity:.9;max-width:60ch}
+.gir-dia button{background:var(--hot);color:#14181c;border:0;border-radius:4px;font:700 .9rem var(--sans);padding:.7rem 1rem;cursor:pointer;min-height:44px}
+.gir-ctl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:8px}
+.gir-ctl input{flex:1 1 260px;font:16px var(--sans);padding:.75rem .9rem;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);min-height:44px}
+.gir-chips{display:flex;flex-wrap:wrap;gap:8px}
+.gir-chips button{font:600 .85rem var(--sans);border:1px solid var(--line);background:var(--bg);color:var(--muted);border-radius:999px;padding:.5rem .9rem;cursor:pointer;min-height:40px}
+.gir-chips button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.gir-n{font:600 .85rem var(--sans);color:var(--muted);margin:10px 0 0}
+.gir-lista{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-top:16px}
+.gir{border:1px solid var(--line);border-radius:6px;padding:18px;background:var(--bg)}
+.gir small{font:800 .72rem var(--sans);color:var(--tag)}
+.gir h3{font:700 1.45rem/1.15 var(--serif);margin:4px 0 8px}
+.gir p{margin:0;font:400 .98rem/1.5 var(--sans)}
+.gir .uso{margin-top:12px;padding:10px 12px;background:var(--surface);border-left:3px solid var(--brand);font-style:italic;color:var(--ink)}
+.gir .uso b{font-style:normal;display:block;font-size:.72rem;color:var(--muted);margin-bottom:2px}
+.gir-nota{font:400 .82rem/1.5 var(--sans);color:var(--muted);margin-top:28px;max-width:70ch}
+.promo-gir{grid-column:1/-1;border-top:1px solid var(--line);padding-top:24px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;text-decoration:none}
+.promo-gir h4{font:700 1.6rem/1.15 var(--serif);margin:4px 0 0}
+.promo-gir .pg-t{flex:1 1 300px}
+.promo-gir .pg-l{display:flex;flex-wrap:wrap;gap:8px}
+.promo-gir .pg-l span{background:var(--hot);color:#14181c;font:700 .85rem var(--sans);padding:.4rem .75rem;border-radius:999px}
+.promo-gir:hover h4{text-decoration:underline}
+@media (max-width:900px){.gir-lista{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.gir-lista{grid-template-columns:1fr}}
 .view{display:none}
 .view.on{display:block}
 
@@ -186,6 +213,7 @@ footer p{margin:10px 0 0}
       <li><a href="#viralizou" data-nav="viralizou">Viralizou</a></li>
       <li><a href="#carreira" data-nav="carreira">Carreira</a></li>
       <li><a href="#inacreditavel" data-nav="inacreditavel">Inacreditável</a></li>
+      <li><a href="#girias" data-nav="girias">Gírias</a></li>
     </ul>
   </div>
 </nav>
@@ -261,15 +289,10 @@ footer p{margin:10px 0 0}
         <h3>Menina fica pendurada durante trajeto do Ligeirão, em Curitiba</h3>
         <p>Cena inusitada chamou a atenção de quem passava pela região central</p>
       </a>
-      <div class="curtas">
-        <h4>Mais notícias</h4>
-        <ul>
-          <li><small>Economia</small><a href="#inicio">Inflação perde força e fecha o mês em 0,21%</a></li>
-          <li><small>Paraná</small><a href="#inicio">Estado anuncia novos investimentos em tecnologia</a></li>
-          <li><small>Esportes</small><a href="#inicio">Athletico busca reação na Série B</a></li>
-          <li><small>Curitiba</small><a href="#inicio">Frente fria traz as quatro estações do ano no mesmo dia</a></li>
-        </ul>
-      </div>
+      <a class="promo-gir" href="#girias">
+        <div class="pg-t"><span class="chapeu">Novo: Dicionário da Gazeta</span><h4>Tô acrílica, tô guache, tô delulu: o glossário oficial das gírias atualizadas</h4></div>
+        <div class="pg-l"><span>Tô amazônica</span><span>FOMO</span><span>Farmar aura</span><span>Tô cooked</span></div>
+      </a>
     </div>
   </div>
 </main>
@@ -321,6 +344,26 @@ footer p{margin:10px 0 0}
   <div class="wrap capa">
     <div class="topo-ed"><span class="chapeu">Editoria</span><h1>Inacreditável</h1><p class="linhafina">Ratos gigantes, quadros fugitivos e outras coisas que você não vai acreditar (mas aconteceram)</p></div>
     <div class="grade" data-cat="inacreditavel"></div>
+  </div>
+</main>
+
+<!-- ===================== GÍRIAS ===================== -->
+<main id="v-girias" class="view">
+  <div class="wrap capa">
+    <div class="topo-ed"><span class="chapeu">Dicionário da Gazeta</span><h1>Gírias atualizadas: o glossário oficial do rolê</h1><p class="linhafina">Para você nunca mais ficar boiando no grupo da firma. Significado, caso de uso e zero julgamento (mentira, um pouquinho de julgamento)</p></div>
+    <div class="gir-dia">
+      <small>Gíria do dia</small>
+      <strong id="gd-t"></strong>
+      <p id="gd-s"></p>
+      <button type="button" id="gd-b">Sortear outra</button>
+    </div>
+    <div class="gir-ctl">
+      <input id="gir-q" type="search" placeholder="Procure uma gíria, tipo delulu" aria-label="Procurar gíria">
+      <div class="gir-chips" role="group" aria-label="Filtrar por tipo"><button type="button" data-gc="todas" class="on">Todas</button><button type="button" data-gc="to">Tô ___</button><button type="button" data-gc="sigla">Siglas</button><button type="button" data-gc="rede">Das redes</button><button type="button" data-gc="elogio">Elogios</button><button type="button" data-gc="treta">Treta</button></div>
+    </div>
+    <p class="gir-n" id="gir-n" aria-live="polite"></p>
+    <div class="gir-lista" id="gir-lista"></div>
+    <p class="gir-nota">As gírias das redes vêm de glossários publicados por jornais e escolas em 2026. As do tipo "Tô ___" de tinta e floresta têm significado oficial definido pela própria redação. Se a sua turma usa diferente, manda a correção.</p>
   </div>
 </main>
 
@@ -963,7 +1006,7 @@ footer p{margin:10px 0 0}
 
 <div class="toast" role="status" aria-live="polite"></div>
 <script>
-  const views=['inicio','confra','policial','curitiba','viralizou','carreira','inacreditavel','rato','palmas','sequestro','halls','monalisa','natal','quadrilhao','megalu','estalecas','ligeirao'];
+  const views=['inicio','girias','confra','policial','curitiba','viralizou','carreira','inacreditavel','rato','palmas','sequestro','halls','monalisa','natal','quadrilhao','megalu','estalecas','ligeirao'];
   const titulos={
     inicio:'Gazeta do Tubo | Notícias da estação até o ponto final',
     confra:'Confra | Gazeta do Tubo',
@@ -972,6 +1015,7 @@ footer p{margin:10px 0 0}
     viralizou:'Viralizou | Gazeta do Tubo',
     carreira:'Carreira | Gazeta do Tubo',
     inacreditavel:'Inacreditável | Gazeta do Tubo',
+    girias:'Gírias atualizadas | Gazeta do Tubo',
     rato:'Rato de 2 metros toma caipirinha no rolê | Gazeta do Tubo',
     palmas:'Confra vira cárcere de palmas | Gazeta do Tubo',
     sequestro:'Analistas sequestradas na saída da confra | Gazeta do Tubo',
@@ -1042,6 +1086,28 @@ footer p{margin:10px 0 0}
       r.textContent=f(b.dataset[k]); try{localStorage.setItem('voto-'+k,b.dataset[k]);}catch(e){}
     }));
   });
+  // gírias
+  {
+    const G=[["to", "Tô amazônica", "Estou imensa, exuberante, cheia de vida e protegida por lei. Ninguém desmata a minha paz.", "Dormi 9 horas, tomei açaí e ninguém me mandou mensagem de trabalho. Tô amazônica."], ["to", "Tô acrílica", "Já chorei o que tinha pra chorar, sequei e agora sou resistente à água. Nada mais me borra.", "Pode mandar o feedback, pode mandar a fatura. Tô acrílica."], ["to", "Tô guache", "O oposto da acrílica: qualquer gotinha me desmancha. Emocionada, frágil, borrando fácil.", "Vi um vídeo de cachorro reencontrando o dono e pronto, tô guache."], ["to", "Tô aquarela", "Transparente demais: dá pra ver tudo que eu sinto só de olhar pra minha cara.", "Não precisa perguntar se eu gostei do presente. Tô aquarela."], ["to", "Tô delulu", "Vivendo uma ilusão com convicção total. A realidade é só uma sugestão.", "Ele curtiu meu story de 2023. Já escolhi o nome dos nossos filhos. Tô delulu."], ["to", "Tô cooked", "Estou frita, perdida, sem salvação. Do inglês \"cozido\".", "Reunião em 5 minutos e eu nem abri a planilha. Tô cooked."], ["to", "Tô gag", "Chocada, de boca aberta, sem reação. Também vale \"fiquei gag\".", "Um rato de 2 metros tomando caipirinha? Tô gag."], ["to", "Tô no bed rot", "Deitada o dia inteiro, sem energia nenhuma, apodrecendo na cama com o celular na cara.", "Sábado? Não me procure. Tô no bed rot."], ["to", "Tô nem sei o quê", "Todas as emoções ao mesmo tempo, em proporções desconhecidas. Nem o próprio dono do sentimento sabe explicar.", "Recebi a cesta de Natal, o rapaz sorriu pra mim e eu... tô nem sei o quê."], ["sigla", "FOMO", "Fear of missing out: o medo de ficar de fora e perder alguma coisa que está acontecendo.", "Fui no rolê cansada só por FOMO. Ainda bem, senão perdia o rato."], ["sigla", "JOMO", "Joy of missing out: a alegria de ficar em casa, sem culpa nenhuma de faltar ao evento.", "Vi os stories da confra de pijama, comendo pipoca. JOMO total."], ["sigla", "FOBO", "Fear of better options: o medo de se comprometer com um plano porque pode aparecer um melhor.", "Não confirmei a confra ainda porque vai que surge um churrasco. Tenho FOBO."], ["sigla", "PPRT", "Papo reto. Fala direta, sem enrolação.", "PPRT: ninguém aguenta mais bater palma."], ["sigla", "CPA", "Vem de \"se pá\": talvez, quem sabe, pode ser.", "CPA eu vou no rolê hoje. Se o rato não for."], ["sigla", "POV", "Point of view: coloca quem está vendo dentro de uma situação.", "POV: você vai pegar gelo e volta com um rato no seu lugar."], ["sigla", "NPC", "Aquela pessoa que parece personagem de fundo de videogame: sem personalidade, só repete as mesmas falas.", "Ele só fala \"bom dia\", \"boa tarde\" e \"segue anexo\". NPC."], ["rede", "Farmar aura", "Fazer coisas para ganhar prestígio, respeito e pose. Quem perde a pose, perde aura.", "Ela chegou de óculos escuros na reunião das 8h só pra farmar aura."], ["rede", "Tankar", "Aguentar, suportar uma situação difícil.", "Não tanko mais uma rodada de karaokê."], ["rede", "Old", "Usado para \"é óbvio\", \"claro que sim\".", "Se eu vou ler a Gazeta do Tubo hoje? Old que sim."], ["rede", "Biscoiteiro", "Quem posta só pra ganhar elogio, like e atenção. O like é o biscoito.", "Postou foto na academia às 5h da manhã com a legenda \"rotina\". Biscoiteira."], ["rede", "Dix", "O perfil secundário do Instagram, só para os amigos mais próximos.", "A foto do rato eu só postei no dix."], ["rede", "Dump", "Aquele carrossel com um monte de fotos aleatórias postadas de uma vez.", "Fiz o dump da confra: 20 fotos, 19 batendo palma."], ["rede", "Flopar", "Não fazer sucesso, não ter repercussão.", "Postei sobre planejamento 2027 e flopou. Postei o rato e viralizou."], ["rede", "Hitar", "Fazer sucesso muito rápido.", "A matéria do Halls hitou no grupo da firma."], ["rede", "Brainrot", "Ficar viciado e meio abobado com algum conteúdo, especialmente vídeo curto e sem sentido.", "Três horas de vídeo de gatinho. Brainrot total."], ["rede", "Six seven", "Bordão viral dos mais novos, gritado do nada e sem significado nenhum. O ponto é justamente esse.", "Perguntei a nota da prova e ele respondeu: six seven."], ["rede", "Muquiço", "Lugar bagunçado, sujo, mal arrumado.", "Minha mesa depois do fechamento do mês virou um muquiço."], ["rede", "Yapping", "Falar sem parar, um monte de coisa, sem chegar a lugar nenhum.", "A reunião era de 15 minutos. Foram 2 horas de yapping."], ["elogio", "Serviu", "Entregou tudo, mandou muito bem.", "A cantora do karaokê serviu. Pena que por 8 horas."], ["elogio", "Slay", "Arrasar, se destacar, brilhar.", "Ela slayou na apresentação de resultados."], ["elogio", "Jantou", "Venceu a discussão ou a situação com sobra.", "Ela respondeu o e-mail com print e data. Jantou."], ["elogio", "Peak", "O auge, o ponto mais alto de alguma coisa.", "Rato tomando caipirinha é o peak do jornalismo curitibano."], ["elogio", "Goat", "O melhor de todos naquilo que faz.", "O rapaz das cestas de Natal é o goat da entrega."], ["elogio", "Rizz", "Charme, lábia, poder de conquista.", "Ele pediu desconto no salgado e ganhou mais seis. Muito rizz."], ["elogio", "Mogar", "Superar alguém, ofuscar todo mundo só de aparecer.", "Ela chegou na confra e mogou até a Mona Lisa."], ["treta", "Coringar", "Perder o controle, surtar.", "Acabou o café às 8h da manhã. A firma inteira coringou."], ["treta", "Crash out", "Explodir emocionalmente, normalmente por motivo pequeno.", "Deu um crash out porque a impressora travou pela terceira vez."], ["treta", "Red flag", "Sinal de alerta de que algo (ou alguém) não presta.", "Não gostar de coxinha é red flag."], ["treta", "Situationship", "Relação indefinida: não é amizade, também não é namoro.", "Os dois dividem o carregador há meses. É uma situationship."], ["treta", "Soft block", "Afastar alguém de leve, sem bloquear de verdade.", "Dei soft block no colega que só manda áudio de 5 minutos."], ["treta", "Aff, veyr", "Irritação, impaciência, aquele suspiro de desistência.", "Aff, veyr, reunião que podia ser um e-mail."]];
+    const NOME={to:'Tô ___',sigla:'Sigla',rede:'Das redes',elogio:'Elogio',treta:'Treta'};
+    const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+    const lista=document.getElementById('gir-lista'),q=document.getElementById('gir-q'),nEl=document.getElementById('gir-n');
+    let cat='todas';
+    const desenha=()=>{
+      const t=norm(q.value.trim());
+      const r=G.filter(g=>(cat==='todas'||g[0]===cat)&&(!t||norm(g[1]+' '+g[2]).includes(t)));
+      lista.innerHTML=r.map(g=>'<article class="gir"><small>'+NOME[g[0]]+'</small><h3>'+esc(g[1])+'</h3><p>'+esc(g[2])+'</p><p class="uso"><b>Caso de uso</b>"'+esc(g[3])+'"</p></article>').join('');
+      nEl.textContent=r.length?r.length+(r.length===1?' gíria encontrada':' gírias encontradas'):'Nenhuma gíria encontrada. Tô cooked.';
+    };
+    q.addEventListener('input',desenha);
+    document.querySelectorAll('[data-gc]').forEach(b=>b.addEventListener('click',()=>{
+      cat=b.dataset.gc;document.querySelectorAll('[data-gc]').forEach(x=>x.classList.toggle('on',x===b));desenha();
+    }));
+    const sorteia=()=>{const g=G[Math.floor(Math.random()*G.length)];document.getElementById('gd-t').textContent=g[1];document.getElementById('gd-s').textContent=g[2];};
+    document.getElementById('gd-b').addEventListener('click',sorteia);
+    sorteia();desenha();
+  }
   rota();
   const toast=document.querySelector('.toast');
   document.querySelectorAll('[data-share]').forEach(b=>b.addEventListener('click',async()=>{
